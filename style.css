@@ -94,6 +94,40 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 #pp{align-self:center;margin-top:22px;background:none;border:1px solid #4a5260;border-radius:20px;color:#fff;padding:6px 20px;font:600 14px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
 #pp:focus-visible{outline:3px solid var(--gold)}
 
+.badgepage{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:40px;overflow:hidden;padding:0 30px 60px;min-height:calc(100vh - 56px);font-family:Montserrat,"Source Sans 3",sans-serif}
+.badges{display:flex;gap:56px;align-items:flex-start;justify-content:center}
+.hang{position:relative;width:270px;padding-top:120px;transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate}
+.hang.one{--t:4deg}.hang.two{--t:-4deg;padding-top:170px;animation-delay:-2.5s}
+@keyframes sway{from{transform:rotate(calc(var(--t) - 1.5deg))}to{transform:rotate(calc(var(--t) + 1.5deg))}}
+.strap{position:absolute;left:calc(50% - 13px);top:0;width:26px;height:98px;background:repeating-linear-gradient(90deg,#e4e3df 0 2px,#d6d5d0 2px 4px);box-shadow:0 4px 8px rgba(0,0,0,.15)}
+.two .strap{height:148px}
+.clip{position:absolute;left:calc(50% - 20px);top:88px;width:40px;height:48px;border-radius:8px 8px 14px 14px;background:linear-gradient(120deg,#3d5266,#1b2733);z-index:2;box-shadow:0 5px 8px rgba(0,0,0,.3)}
+.two .clip{top:138px}
+.holder{background:#f1f0ec;border-radius:22px;padding:30px 13px 13px;box-shadow:0 26px 45px rgba(0,0,0,.22),0 2px 6px rgba(0,0,0,.14);position:relative}
+.slot{position:absolute;left:calc(50% - 24px);top:11px;width:48px;height:10px;border-radius:6px;background:#c9c8c3}
+.face{height:390px;border-radius:12px;overflow:hidden;position:relative;background:#d6d6d4}
+.hex{width:42px;height:38px;color:#111}
+.front .hex{position:absolute;left:12px;top:12px}
+.front .who{width:100%;height:270px;object-fit:cover;object-position:50% 0;filter:grayscale(1) contrast(1.05);display:block;max-width:none}
+.plate{position:absolute;left:0;right:0;bottom:0;height:160px;background:#141414;color:#fff;padding:34px 14px 10px;clip-path:polygon(0 24px,100% 0,100% 100%,0 100%)}
+.nm{font-size:18px;font-weight:500;line-height:1.25}
+.role{font-size:11px;line-height:1.5;color:#cfcfcf;margin-top:6px}
+.num{font-size:10px;letter-spacing:.04em;color:#cfcfcf;position:absolute;left:14px;bottom:10px}
+.plate .qr{position:absolute;right:12px;top:42px;width:72px;height:72px;border-radius:4px}
+.back{text-align:center;padding:20px 14px;color:#111}
+.back .head{font-weight:800;font-size:15px;text-transform:uppercase;margin-top:8px}
+.back .note{font-size:12px;line-height:1.5;margin:6px 0 10px}
+.back ul{list-style:none}
+.back li a{display:block;color:#111;font-weight:500;font-size:14px;padding:8px 0;border-top:1px solid #b9b9b6;text-decoration:none}
+.back li a:hover{text-decoration:underline}
+.site{font-size:11px;margin-top:10px;color:#333}
+.say{max-width:300px;padding:0 10px}
+.say h1,main .say h1{font-size:clamp(40px,5vw,60px);font-weight:800;font-family:Montserrat,"Source Sans 3",sans-serif;text-transform:uppercase;line-height:1.1;margin-bottom:22px}
+.say h1 span{color:#1b2733}
+.say p{font-size:17px}
+@media(max-width:700px){.say{order:-1;padding-top:28px}.badges{flex-direction:column;align-items:center;gap:0}.hang.two{padding-top:120px;margin-top:-6px}.two .strap{height:98px}.two .clip{top:88px}}
+@media(prefers-reduced-motion:reduce){.hang{animation:none;transform:rotate(var(--t))}}
+
 :root{--paper:#fff;--ink:#0b0b0b}
 body{background:#fff}
 nav{background:#fff;border-bottom:2px solid #0b0b0b}
