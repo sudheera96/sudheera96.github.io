@@ -201,7 +201,8 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 .vc img{display:block;width:100%;height:auto;border-radius:14px}
 .vc figcaption{padding:8px 2px 0;line-height:1.3}
 .vc figcaption b{display:block;font-size:15px;color:#0b0b0b}
-.vc figcaption span{font-size:13px;color:#5c6660}
+.vc figcaption span{display:block;font-size:13px;color:#5c6660}
+.vc figcaption span.ai{margin-top:3px;font-style:italic;font-weight:700}
 .vt{background:#f4f9f7;border:1px solid #d3e3dd;border-radius:14px;padding:18px}
 .vt>span{font-size:13px;font-weight:700;color:var(--green)}
 .vt h3{margin:4px 0 6px;font-size:19px}
@@ -212,6 +213,15 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 @keyframes vdown{from{transform:translateY(-50%)}to{transform:translateY(0)}}
 @media(max-width:780px){.vwall{grid-template-columns:1fr;height:auto;gap:12px}.vintro .ask{font-size:30px}.vcols{grid-template-columns:repeat(2,minmax(0,1fr));height:78svh;gap:10px}.vcol:nth-child(3){display:none}.vset{gap:10px;padding-bottom:10px}.vm{display:flex;gap:10px}.vt{padding:12px}.vt h3{font-size:16px}.vt p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.vtrack{animation:none!important}.vset[aria-hidden]{display:none}.vcol{overflow:auto}.vintro button{display:none}}
+
+@media(min-width:781px){
+.vwall{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:8px;width:100%;max-width:860px;margin:0 auto}
+.vintro{text-align:center;padding-top:14px}
+.vintro h1{margin-bottom:4px}
+.vintro .ask{font-size:32px;margin:0 auto 6px;max-width:none;text-align:center}
+.vintro p{font-size:15px;max-width:720px;margin:0 auto 8px}
+.vcols{min-height:0}
+}
 
 :root{--paper:#fff;--ink:#0b0b0b}
 body{background:#fff}
