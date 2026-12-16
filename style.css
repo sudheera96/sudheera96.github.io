@@ -93,3 +93,26 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 .names b{display:block;color:#fff;font-size:16px}
 #pp{align-self:center;margin-top:22px;background:none;border:1px solid #4a5260;border-radius:20px;color:#fff;padding:6px 20px;font:600 14px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
 #pp:focus-visible{outline:3px solid var(--gold)}
+
+:root{--paper:#fff;--ink:#0b0b0b}
+body{background:#fff}
+nav{background:#fff;border-bottom:2px solid #0b0b0b}
+nav a{color:#0b0b0b}
+nav a[aria-current="page"]{color:var(--green);border-bottom-color:var(--green)}
+h1,h2,main h1{color:#0b0b0b}
+.stage{background:#fff;color:#0b0b0b}
+.stage .me{-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent);-webkit-mask-composite:source-over;mask-composite:add}
+.stage h1{text-shadow:none}
+.stage .kicker{color:var(--green)}
+.stage .btn{background:#fff;color:#0b0b0b;border-color:#0b0b0b}
+.stage .btn.main{background:#0b0b0b;color:#fff}
+.tiles a{color:#0b0b0b;background:#fff;border:2px solid #0b0b0b;backdrop-filter:none}
+.tiles a:hover{background:#0b0b0b;color:#fff}
+.tiles span{color:var(--green)}
+.tiles a:hover span{color:var(--gold)}
+@media(max-width:760px){.stage{background:#fff}}
+.certstage{background:#fff;color:#0b0b0b}
+.tile{color:#fff}
+.names{color:#4a4a4a}
+.names b{color:#0b0b0b}
+#pp{color:#0b0b0b;border-color:#0b0b0b}
