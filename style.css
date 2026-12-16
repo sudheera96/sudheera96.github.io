@@ -147,6 +147,12 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 .talk{animation:pulse .7s ease-in-out infinite alternate}
 .grow{animation:bob 2.4s ease-in-out infinite alternate}
 .lv{animation:open 3.8s ease-in-out infinite alternate}
+.ly{animation:assemble 11s cubic-bezier(.6,0,.3,1) infinite}
+.proj:nth-of-type(even) .ly{animation-delay:-5.5s}
+.run{stroke-dasharray:14 140;animation:run 2.8s linear infinite}
+.fig:hover .ly{animation-play-state:paused}
+@keyframes assemble{0%,6%{transform:translateY(var(--dy))}30%,82%{transform:translateY(0)}100%{transform:translateY(var(--dy))}}
+@keyframes run{from{stroke-dashoffset:154}to{stroke-dashoffset:0}}
 .dot{animation:rise 2.6s linear infinite}
 @keyframes open{from{transform:translateY(0)}to{transform:translateY(var(--up))}}
 @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(-300px);opacity:0}}
@@ -158,7 +164,7 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 @keyframes flow{from{transform:translate(0,0)}to{transform:translate(41.6px,24px)}}
 @keyframes pick{0%,30%,100%{transform:scale(1)}12%{transform:scale(1.22)}}
 @media(max-width:780px){.proj,.proj:nth-of-type(even){grid-template-columns:1fr;gap:12px}.proj:nth-of-type(even) .fig{order:0}.fig svg{font-size:18px;letter-spacing:0}}
-@media(prefers-reduced-motion:reduce){.bob,.pick,.lv,.dot{animation:none}}
+@media(prefers-reduced-motion:reduce){.bob,.pick,.lv,.dot,.ly,.run{animation:none}.run{display:none}}
 
 .onebook{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:center;padding:14px 0;min-height:calc(100svh - 58px);box-sizing:border-box;border:0;margin:0}
 .onebook figure{margin:0}
