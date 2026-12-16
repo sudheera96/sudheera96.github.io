@@ -150,3 +150,25 @@ h1,h2,main h1{color:#0b0b0b}
 .names{color:#4a4a4a}
 .names b{color:#0b0b0b}
 #pp{color:#0b0b0b;border-color:#0b0b0b}
+
+.front{background:linear-gradient(160deg,#ffd36e 0%,#ff9f7a 55%,#f0679e 100%)}
+.front .who{filter:none}
+.plate{background:linear-gradient(135deg,#c81d6b,#6b2bb5)}
+.plate .role,.plate .num{color:#fff}
+.holder{background:#fff;border:1px solid #eee}
+.slot{background:#dcdcdc}
+.back{background:linear-gradient(165deg,#0f7a66,#12507f 60%,#4b2a91);color:#fff;padding-top:26px}
+.back .head{color:#ffd36e;font-size:18px;margin-top:0}
+.back .note{margin-bottom:14px}
+.back li{margin-bottom:8px}
+.back li a{border:0;border-radius:20px;background:#fff;color:#12233d;font-weight:800;padding:8px 0}
+.back li:nth-child(1) a{background:#8fd3ff}
+.back li:nth-child(2) a{background:#ffd36e}
+.back li:nth-child(3) a{background:#9ff0c4}
+.back li:nth-child(4) a{background:#ffb3c9}
+.back li:nth-child(5) a{background:#d3c2ff}
+.site{color:#fff}
+.one .strap{background:repeating-linear-gradient(90deg,#f0518f 0 2px,#d92b72 2px 4px)}
+.two .strap{background:repeating-linear-gradient(90deg,#1fa68a 0 2px,#0f7a66 2px 4px)}
+.clip{background:linear-gradient(120deg,#ffd36e,#e89a1c)}
+.say h1 span{color:#c81d6b}
