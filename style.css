@@ -266,6 +266,8 @@ h1,h2,main h1{color:#0b0b0b}
 .names{color:#4a4a4a}
 .names b{color:#0b0b0b}
 #pp{color:#0b0b0b;border-color:#0b0b0b}
+.stage{justify-content:center;padding:28px 0 0}
+@media(max-width:760px){.stage{padding:0 0 28px}}
 
 nav .wrap{max-width:none;width:auto;margin:0;padding-left:32px;padding-right:32px;box-sizing:border-box;display:flex;align-items:center;justify-content:flex-end;padding-top:12px;padding-bottom:12px}
 nav a.brand{margin-right:auto;font-weight:800;font-size:19px;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;border-bottom:0}
