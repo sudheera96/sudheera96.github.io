@@ -115,17 +115,6 @@ h2.sub{font-size:26px;margin:8px 0 14px}
 #pp{align-self:center;margin-top:22px;background:none;border:1px solid #4a5260;border-radius:20px;color:#fff;padding:6px 20px;font:600 14px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
 #pp:focus-visible{outline:3px solid var(--gold)}
 
-body main:has(>.badgepage){max-width:none;width:100%;margin:0;padding:0;box-sizing:border-box}
-main>.badgepage{position:relative;isolation:isolate}
-.tenk{display:block;width:min(360px,90%)}
-.tenk img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
-@media(min-width:1200px){
-main>.badgepage{flex-wrap:nowrap;padding:0 31vw 0 24px;height:calc(100vh - 56px);min-height:680px;gap:28px}
-.tenk{position:absolute;right:0;bottom:0;width:33vw;z-index:-1}
-.say{flex:0 0 270px}
-}
-@media(min-width:1200px) and (max-width:1420px){.badges{zoom:.86}.say h1,main .say h1{font-size:44px}}
-
 .badgepage{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:40px;overflow:hidden;padding:0 30px 60px;min-height:calc(100vh - 56px)}
 .badges{display:flex;gap:44px;align-items:flex-start;justify-content:center}
 .hang{position:relative;width:270px;padding-top:132px;transform-origin:50% 0;animation:sway 6s ease-in-out infinite alternate}
