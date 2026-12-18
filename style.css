@@ -114,6 +114,18 @@ h2.sub{font-size:26px;margin:8px 0 14px}
 .names b{display:block;color:#fff;font-size:16px}
 #pp{align-self:center;margin-top:22px;background:none;border:1px solid #4a5260;border-radius:20px;color:#fff;padding:6px 20px;font:600 14px "Source Sans 3",system-ui,sans-serif;cursor:pointer}
 #pp:focus-visible{outline:3px solid var(--gold)}
+.shows{font-size:16px;margin-top:10px}
+.work .lead{max-width:680px;margin:6px 0 10px}
+.minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}
+.minis .proj.mini{display:block;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:0}
+.minis .proj.mini .fig{margin:0 0 16px;order:0}
+.minis .proj.mini .fig svg{display:block;width:100%;height:auto}
+.minis .proj.mini h2{font-size:22px}
+.minis .proj.mini .txt p{font-size:16px}
+@media(max-width:780px){.minis{grid-template-columns:1fr}}
+.revs{display:block;max-width:640px}
+.finding{font-size:16px;line-height:1.55;margin-top:10px;max-width:640px}
+.note{font-size:15px;color:#4a5a52;margin:0 0 12px}
 
 .badgepage{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:40px;overflow:hidden;padding:0 30px 60px;min-height:calc(100vh - 56px)}
 .badges{display:flex;gap:44px;align-items:flex-start;justify-content:center}
@@ -186,6 +198,8 @@ h2.sub{font-size:26px;margin:8px 0 14px}
 @keyframes pick{0%,30%,100%{transform:scale(1)}12%{transform:scale(1.22)}}
 @media(max-width:780px){.proj,.proj:nth-of-type(even){grid-template-columns:1fr;gap:12px}.proj:nth-of-type(even) .fig{order:0}.fig svg{font-size:18px;letter-spacing:0}}
 @media(prefers-reduced-motion:reduce){.bob,.pick,.lv,.dot,.ly,.run{animation:none}.run{display:none}}
+.bkcontents{max-width:760px;margin:0 auto;padding:40px 0 70px}.bkcontents h2{font:600 28px/1.2 Fraunces,serif;margin-bottom:18px}.bkcontents ol{list-style:decimal;padding-left:26px}.bkcontents li{margin:0 0 14px;padding-left:6px}.bkcontents li b{display:block;font-size:18px}.bkcontents li span{color:var(--soft);font-size:16px}.bkfoot{margin-top:22px;font-size:15px;color:var(--soft)}
+.bmeta{font-size:15px;line-height:1.45;color:#4a5a52;margin:8px 0 0;max-width:520px}
 
 .onebook{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:center;padding:14px 0;min-height:calc(100svh - 58px);box-sizing:border-box;border:0;margin:0}
 .onebook figure{margin:0}
