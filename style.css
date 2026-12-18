@@ -81,6 +81,55 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 }
 @media(prefers-reduced-motion:reduce){.tiles a{transition:none}}
 
+#writing{max-width:1100px}
+#writing .lead{margin-bottom:28px}
+.wstage{perspective:1400px;padding:10px 0 20px}
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;transform-style:preserve-3d}
+.wcard{display:flex;flex-direction:column;background:#eef2ef;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 1px 0 #dbe4de;transform-origin:50% 100%;animation:wpop .9s cubic-bezier(.2,.9,.25,1.15) both,wfloat 7s ease-in-out infinite;animation-delay:calc(var(--i)*.14s),calc(var(--i)*.14s + 1s);transition:transform .35s cubic-bezier(.2,.9,.25,1.2),box-shadow .35s}
+.wcard:nth-child(even){animation-duration:.9s,8.5s}
+.wcard.big{grid-column:1/-1}
+.wcard.big .wimg{aspect-ratio:1400/436}
+.wcard.big .wtxt{padding:24px 32px 28px}
+.wcard.big h3{font-size:26px}
+.wimg{aspect-ratio:16/9;overflow:hidden}
+.wimg img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .6s ease}
+.wcard:hover .wimg img{transform:scale(1.05)}
+.wtxt{padding:20px 24px 24px;display:flex;flex-direction:column}
+.wtxt h3{margin:6px 0 8px;font-size:21px;line-height:1.2;display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.wtxt h3 svg{flex:0 0 auto;margin-top:2px;transition:transform .3s}
+.wcard:hover h3 svg{transform:translateX(4px) scale(1.12)}
+.wtxt p{margin:0;color:var(--soft);font-size:16px}
+.wcard:hover,.wcard:focus-visible{animation-play-state:running,paused;transform:translateY(-10px) scale(1.025);box-shadow:0 24px 44px rgba(13,51,42,.22)}
+.wjs .wcard:not(.in){opacity:0;animation-play-state:paused,paused}
+@keyframes wpop{from{opacity:0;transform:translateY(60px) rotateX(24deg) rotateZ(-3deg) scale(.88)}to{opacity:1;transform:none}}
+@keyframes wfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+#writing .buy{margin-top:26px}#writing .buy a{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;border-radius:40px;padding:8px 20px}
+@media(max-width:760px){.wgrid{grid-template-columns:1fr}.wcard.big .wimg{aspect-ratio:1400/436}.wcard.big .wtxt{padding:20px 24px 24px}.wcard.big h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.wcard{animation:none!important;transition:none}.wimg img{transition:none}}
+/* professional pass */
+#writing{max-width:900px}
+.wstage{perspective:none;padding:0}
+.wgrid{display:block}
+.wcard,.wcard.big{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:center;background:transparent;border-radius:0;box-shadow:none;border-top:1px solid #dfe6e2;padding:28px 0;overflow:visible;transform:none;transform-origin:50% 50%;animation:wrise .6s ease both;animation-delay:calc(var(--i)*.08s);transition:none}
+.wcard:last-child{border-bottom:1px solid #dfe6e2}
+.wcard:hover,.wcard:focus-visible,.wcard.big:hover{transform:none;box-shadow:none;animation-play-state:running}
+.wimg,.wcard.big .wimg{aspect-ratio:16/10;border:1px solid #e3e8e5;border-radius:10px;background:#fff}
+.wimg img{object-fit:contain;padding:6px}
+.wcard:hover .wimg img{transform:scale(1.03)}
+.wtxt,.wcard.big .wtxt{padding:0}
+.wtxt .tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.wtxt h3,.wcard.big h3{font-size:22px;margin:8px 0 8px;display:block}
+.wtxt h3 svg{display:inline-block;vertical-align:-3px;margin-left:8px;width:18px;height:18px;opacity:.55;transition:transform .25s,opacity .25s}
+.wcard:hover h3{color:var(--green)}
+.wcard:hover h3 svg{transform:translateX(4px);opacity:1}
+.wtxt p{font-size:16px;line-height:1.55}
+.wjs .wcard:not(.in){opacity:0;transform:translateY(14px);animation:none}
+.wcard.in{animation:wrise .6s ease both}
+@keyframes wrise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.wcard,.wcard.big{grid-template-columns:1fr;gap:14px}}
+@media(prefers-reduced-motion:reduce){.wcard{animation:none!important;opacity:1!important;transform:none!important}}
+
+
 .edu{list-style:none;padding:0;margin:22px 0 0;font-size:16px}
 .edu li{margin-bottom:10px}
 .edu b{display:block}
