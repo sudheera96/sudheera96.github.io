@@ -267,6 +267,17 @@ h1,h2,main h1{color:#0b0b0b}
 .names b{color:#0b0b0b}
 #pp{color:#0b0b0b;border-color:#0b0b0b}
 .stage{justify-content:center;padding:28px 0 0}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding-top:22px;padding-bottom:28px}
+.stats div{border:2px solid #0b0b0b;background:#fff;padding:14px 14px 16px;font-size:15px;line-height:1.35}
+.stats b{display:block;font:700 30px/1.1 Fraunces,Georgia,serif;color:var(--green);margin-bottom:6px}
+.stats a{color:inherit}
+#about p.lead+p.lead{margin-top:16px}
+.stats.pre div{opacity:0;transform:translateY(22px)}
+.stats.in div{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease,box-shadow .25s,border-color .25s}
+.stats.in div:nth-child(2){transition-delay:.12s,.12s,0s,0s}.stats.in div:nth-child(3){transition-delay:.24s,.24s,0s,0s}.stats.in div:nth-child(4){transition-delay:.36s,.36s,0s,0s}.stats.in div:nth-child(5){transition-delay:.48s,.48s,0s,0s}
+.stats div:hover{box-shadow:6px 6px 0 var(--green);border-color:var(--green);transition-delay:0s!important}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.stats{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.stage{padding:0 0 28px}}
 
 nav .wrap{max-width:none;width:auto;margin:0;padding-left:32px;padding-right:32px;box-sizing:border-box;display:flex;align-items:center;justify-content:flex-end;padding-top:12px;padding-bottom:12px}

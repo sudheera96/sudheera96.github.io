@@ -6,7 +6,7 @@
 <title>Sri Sudheera Chitipolu</title>
 <meta name="claude:search" content="Personal website of Sri Sudheera Chitipolu, a data engineer and PhD student in AI. It presents research on diabetes, food access and farmland, healthcare AI projects, peer review, volunteer work, a book and certifications. It is a portfolio website in deep green and gold.">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=35">
+<link rel="stylesheet" href="style.css?v=37">
 </head>
 <body>
 <nav aria-label="Pages"><div class="wrap"><a class="brand" href="index.html">Sri Sudheera Chitipolu</a><a href="index.html" aria-current="page">About</a><a href="research.html">Research</a><a href="peer-review.html">Peer review</a><a href="projects.html">Projects</a><a href="volunteering.html">Volunteering</a><a href="book.html">Book</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact</a></div></nav>
@@ -19,11 +19,26 @@
 <div class="btns"><a class="btn main" href="research.html">See my research</a><a class="btn" href="https://scholar.google.com/citations?user=JawOOxAAAAAJ">Google Scholar</a><a class="btn" href="https://orcid.org/0009-0006-9665-6195">ORCID</a></div>
 <ul class="edu" aria-label="Education"><li><b>PhD in Information Technology, Specialization in Artificial Intelligence</b>University of the Cumberlands · 2024 to present</li><li><b>MS in Applied Computer Science, 4.0/4.0</b>Northwest Missouri State University · 2020 to 2021</li></ul>
 </div>
+<div class="wrap stats" aria-label="Impact in numbers">
+<div><b>35%</b>lower latency and 10% lower cloud cost</div>
+<div><b>Multi-TB</b>nutrition and glucose data</div>
+<div><b>11,974</b>census tracts analyzed in California and Michigan</div>
+<div><b>3</b>editor-verified peer reviews for health AI and public health journals</div>
+<div><b>24+</b>real healthcare AI deployments studied for my book</div>
+</div>
+<script>
+(function(){var st=document.querySelector('.stats');if(!st||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+var bs=st.querySelectorAll('b');st.classList.add('pre');
+bs.forEach(function(b){var m=b.textContent.match(/^([\d,]+)(.*)$/);if(m){b.dataset.to=m[1].replace(/,/g,'');b.dataset.fmt=m[1].indexOf(',')>-1?'1':'';b.dataset.rest=m[2];}});
+function run(b){var to=+b.dataset.to,t0=null,d=1100;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/d,1),e=1-Math.pow(1-p,3),v=Math.round(to*e);b.textContent=(b.dataset.fmt?v.toLocaleString('en-US'):v)+b.dataset.rest;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+new IntersectionObserver(function(es,o){es.forEach(function(e){if(!e.isIntersecting)return;o.disconnect();st.classList.add('in');bs.forEach(function(b,i){if(b.dataset.to)setTimeout(function(){run(b)},i*120)})})},{threshold:.35}).observe(st);})();
+</script>
 </header>
 <main class="wrap">
 <section id="about">
 <h2>About me</h2>
-<p class="lead">I build healthcare AI that can show its evidence. My research asks a simple question: when AI tells people what to eat, does it know whether they can actually get that food?</p>
+<p class="lead">I am a data and AI engineer with about nine years of experience turning large, messy data into reliable, production-ready analytics. In healthcare technology, I built cloud pipelines that unified nutrition, glucose and sensor data from multi-terabyte datasets, and designed retrieval-augmented generation (RAG) and vector search workflows that cut searches through unstructured clinical logs from hours to seconds. I have also led delivery of enterprise AI agents, using deterministic validation to keep their answers accurate and safe.</p>
+<p class="lead">My research asks one question: when AI tells people what to eat, does it know whether they can actually get that food? Alongside it, I review for health AI journals, volunteer on AI evaluation and safety for public health, and wrote <em>AI on Call</em>, a book on healthcare AI deployments.</p>
 <ul class="skills" aria-label="Core skills"><li>Python</li><li>Google Cloud</li><li>BigQuery</li><li>Databricks</li><li>Apache Spark</li><li>Snowflake</li><li>Kubernetes</li><li>FHIR R4</li><li>Retrieval-augmented generation</li><li>AI agents</li></ul>
 </section>
 <section id="why">
