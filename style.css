@@ -127,6 +127,37 @@ main h1{font-size:clamp(32px,5vw,44px);color:var(--deep);margin-bottom:24px}
 .wcard.in{animation:wrise .6s ease both}
 @keyframes wrise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(max-width:760px){.wcard,.wcard.big{grid-template-columns:1fr;gap:14px}}
+/* side-by-side pass */
+#writing{max-width:1040px}
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.wcard,.wcard.big{display:flex;flex-direction:column;gap:0;align-items:stretch;border:1px solid #dfe6e2;border-radius:14px;padding:0;overflow:hidden;background:#fff}
+.wcard:last-child{border-bottom:1px solid #dfe6e2}
+.wcard.big{grid-column:1/-1}
+.wimg,.wcard.big .wimg{aspect-ratio:16/9;border:0;border-bottom:1px solid #e8eeea;border-radius:0}
+.wcard.big .wimg{aspect-ratio:1400/436}
+.wimg img{padding:10px}
+.wtxt,.wcard.big .wtxt{padding:20px 24px 24px}
+.wcard:hover{border-color:#b9cbc2}
+@media(max-width:760px){.wgrid{grid-template-columns:1fr}}
+/* three-up pager */
+#writing{max-width:1180px}
+.wgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.wcard[hidden]{display:none}
+.wcard.big{grid-column:auto}
+.wimg,.wcard.big .wimg{aspect-ratio:16/10}
+.wtxt,.wcard.big .wtxt{padding:18px 20px 22px}
+.wtxt h3,.wcard.big h3{font-size:19px;line-height:1.25}
+.wtxt p{font-size:15px}
+.wtxt .tag{font-size:11px}
+.wnav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:26px}
+.wnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--green);background:#fff;color:var(--green);font-size:22px;line-height:1;cursor:pointer;transition:background .2s,color .2s}
+.wnav button:hover:not(:disabled){background:var(--green);color:#fff}
+.wnav button:disabled{opacity:.3;cursor:default}
+.wcount{font-size:15px;color:var(--soft);min-width:48px;text-align:center}
+@media(max-width:980px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.wgrid{grid-template-columns:1fr}}
+
+
 @media(prefers-reduced-motion:reduce){.wcard{animation:none!important;opacity:1!important;transform:none!important}}
 
 
